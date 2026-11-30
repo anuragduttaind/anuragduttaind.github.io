@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anuragduttaind.github.io/sitemap.xml
