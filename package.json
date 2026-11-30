@@ -1,0 +1,11 @@
+{
+  "name": "anuragduttaind.github.io",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write \"**/*.{html,css,md,json}\"",
+    "format:check": "prettier --check \"**/*.{html,css,md,json}\""
+  },
+  "devDependencies": {
+    "prettier": "3.3.3"
+  }
+}
