@@ -305,3 +305,10 @@ a:focus-visible,
     margin-bottom: 8px;
   }
 }
+
+/* Justified text leaves wide gaps on narrow screens */
+@media (max-width: 520px) {
+  p {
+    text-align: left;
+  }
+}
